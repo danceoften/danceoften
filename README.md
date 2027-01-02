@@ -10,6 +10,6 @@ I have worked on ticketing for trade fairs and stadiums, medical devices, the It
 
 **Teaching.** I run company courses on .NET, SQL, cloud, DevOps, agile working and AI. The topics are in my [course catalogue](https://github.com/danceoften/learn) (in Italian).
 
-**What I am looking for.** One permanent part-time role, 2 or 3 full days a week, ideally in a small or mid-sized company, alongside my teaching. I consider full-time work only for selected projects. I live in Bologna, Italy, and I speak Italian and English.
+**Availability.** I'm available for remote, part-time work, 2 or 3 full days a week, ideally with a small or mid-sized company looking for someone they can rely on over time. I also teach IT courses for businesses and consider full-time work for selected projects. I'm based in Bologna, Italy, and speak Italian and English.
 
 You can find me on [LinkedIn](https://www.linkedin.com/in/daniele-software-net/). I don't live on social media: I read messages there calmly, once a week.
